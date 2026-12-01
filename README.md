@@ -13,7 +13,7 @@ Custom patches for [Morphe](https://github.com/MorpheApp), the Android app patch
 
 ### Waze
 
-Supported version: `5.27.5.0` (APKM)
+Supported version: any (APKM)
 
 | Patch | Description |
 | --- | --- |
