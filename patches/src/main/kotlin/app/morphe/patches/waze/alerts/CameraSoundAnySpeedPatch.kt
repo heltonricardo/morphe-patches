@@ -28,7 +28,7 @@ private object ConfigSyncedFromServerFingerprint : Fingerprint(
 @Suppress("unused")
 val cameraSoundAnySpeedPatch = bytecodePatch(
     name = "Speed camera sound at any speed",
-    description = "Plays Waze's own speed camera sound even when you are below the speed limit.",
+    description = "Plays Waze's own speed camera sound at any speed, only for cameras from Waze's own database. Does not use OpenStreetMap or any other external camera data.",
 ) {
     compatibleWith(COMPATIBILITY_WAZE)
 
