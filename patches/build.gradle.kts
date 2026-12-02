@@ -3,7 +3,7 @@ group = "app.morphe"
 patches {
     about {
         name = "heltonricardo patches"
-        description = "Patches for apps I use. Waze: hide route street name balloons."
+        description = "Patches for apps I use. Waze: hide route street name balloons, speed camera sound at any speed."
         source = "https://github.com/heltonricardo/morphe-patches.git"
         author = "heltonricardo"
         contact = "https://github.com/heltonricardo"
